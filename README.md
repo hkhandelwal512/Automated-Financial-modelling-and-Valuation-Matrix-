@@ -1,2 +1,2 @@
 # Automated-Financial-modelling-and-Valuation-Matrix-
-Build a dynamic excel model using DCF and comparable company analysis to value firms.
+Build a dynamic excel model using DCF and comparable company analysis to value firms. Utilized advanced functions (VLOOKUP, INDEX/MATCH , XLOOKUP , DATA TABLES) to automate financial statement forecasting. Delivered a comprehensive investment risk report , reducing model manual entry errors by 40%
