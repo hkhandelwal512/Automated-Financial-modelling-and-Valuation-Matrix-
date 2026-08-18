@@ -1,1 +1,2 @@
 # Automated-Financial-modelling-and-Valuation-Matrix-
+Automated Financial Modeling & Valuation Matrix is a Python-based financial analysis toolkit designed to automate financial modeling, company valuation, and scenario analysis. The project transforms financial data and assumptions into structured valuation models, enabling users to evaluate companies efficiently across multiple methodologies and scenarios.
